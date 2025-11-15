@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "64c3e2f1a1b2c3d4e5f67890",
+    "orderId": "ORD1234567890",
+    "userId": "USR1234567890",
+    "etaDate": "2025-07-30T15:30:00.000Z",
+    "deliveryAddress": {
+      "street": "123 Main St",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "zip": "380001",
+      "country": "India"
+    },
+    "userLatLng": {
+      "lat": 23.0225,
+      "lng": 72.5714
+    },
+    "deliveryType": "Express",
+    "status": "Shipped",
+    "timestamp": "2025-07-28T10:00:00.000Z"
+  },
+  {
+    "_id": "64c3e2f1a1b2c3d4e5f67891",
+    "orderId": "ORD1234567891",
+    "userId": "USR1234567891",
+    "etaDate": "2025-07-31T18:00:00.000Z",
+    "deliveryAddress": {
+      "street": "456 Park Ave",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "zip": "382007",
+      "country": "India"
+    },
+    "userLatLng": {
+      "lat": 23.2231,
+      "lng": 72.6509
+    },
+    "deliveryType": "Standard",
+    "status": "Processing",
+    "timestamp": "2025-07-28T11:00:00.000Z"
+  }
+]

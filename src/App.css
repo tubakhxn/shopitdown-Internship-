@@ -1,0 +1,97 @@
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url('/header.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  background-position: center center;
+  background-color: #000;
+  color: #fff;
+  overflow-x: hidden;
+  width: 100vw;
+  min-width: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.page-content {
+  background-color: rgba(0, 0, 0, 0.6); 
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100vw;
+}
+
+.section {
+  margin-bottom: 4rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  margin: 0 auto;
+}
+@media (max-width: 600px) {
+  .page-content {
+    padding: 0.5rem 0.2rem;
+  }
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .product-card {
+    padding: 0.7rem;
+    min-width: 0;
+    width: 100%;
+    max-width: 98vw;
+  }
+  .offer-banner {
+    padding: 0.5rem;
+    font-size: 0.95em;
+  }
+}
+
+.product-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.offer-banner {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.offer-item {
+  background-color: #ffdd57;
+  color: #000;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+* {
+  box-sizing: border-box;
+}
